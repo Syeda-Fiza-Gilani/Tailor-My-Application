@@ -1,5 +1,5 @@
 # Tailor My Application
-
+               
 A tool that turns a job posting link into a tailored resume and cover letter, saved to Google Docs. It has a simple landing page for the input and an n8n workflow that does the work. I built it to learn how to combine a frontend, a webhook, and AI steps into one project.  
 
 <img width="1224" height="845" alt="Landing page screenshot" src="https://github.com/user-attachments/assets/52b010ee-0b38-4848-a447-e2d21143faee" />
